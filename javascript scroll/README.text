@@ -1,0 +1,60 @@
+
+작성자: 전혜림(2025011808)
+작성일: 2025.11.12
+
+[ 목차 ]
+1) 기획 목적
+2) 기획 과정
+    2-1 스토리보드
+    2-2 워크플로우(FIGMA)
+    2-3 구현(VS CODE)
+    2-4 형상관리시스템(GITHUB)
+3) 참고 및 출처
+
+--- --- --- --- --- --- --- --- --- --- ---
+
+1) 기획목적
+    - JSVASCRIPT를 활용하여 웹 사이트를 구현하기.
+    - CSS를 JS를 통해 웹 문서에 적용시키기.
+    - window 객체를 사용하여 동적 이벤트 적용하기.
+
+2) 기획과정
+    2-1 스토리보드 
+    * 작업본 2-2 링크에 같이 첨부
+        2-1-1 스타일
+            COLOR: 
+                main #000
+                sub #ccc #fff #eee
+            font:
+                h2 4em
+                p 3.5em
+                article h2 2em
+                article p 1.5em
+                sub p 0.5em
+                행간 : 150%
+        2-1-2 기능 및 구성
+            JS:
+                - window.load()를 사용하여 x방향으로 스크롤 되는 이벤트
+                - 객체 함수를 만든 후 활용
+            구성:
+                - 단일 페이지 구성
+                - 수성부터 해왕성까지 8개의 행성을 flex로 나열
+                - 나열된 행성에 부가적인 설명 추가
+                  (텍스트 내용 CHATGPT 사용)
+    2-2 워크플로우(FIGMA)
+        - FIGMA 링크 첨부
+        워크플로우 작업창
+         https://liii.ink/RoyaqIFta8M8ddU_
+        워크플로우 실행창
+         https://liii.ink/s39PDRigQBLAKv4t
+    2-3 구현(VS CODE)
+    2-4 형상관리시스템(GITHUB)
+        - github 링크 첨부
+         https://j-hyerim.github.io/251110_JS/js/javascript%20scroll/index.html
+
+3) 참고 및 출처
+    이미지 자료
+    - 나사 공식 자료
+    https://visibleearth.nasa.gov/
+    - 나사 기반 행성텍스쳐 자료
+    https://www.solarsystemscope.com/textures/

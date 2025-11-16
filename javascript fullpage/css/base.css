@@ -1,0 +1,184 @@
+@charset "utf-8";
+
+html,body {
+    width:100%;
+    height:100%;
+    margin:0px;
+    padding:0px;
+    overflow:hidden;
+    font-family:sans-serif;
+    background-color: #000;
+}
+body{
+    background-image: url(../img/bg1.png);
+    background-size: 100%;
+}
+
+/* 레이아웃 */
+#fullpage {
+    position:relative;
+    top:0px;
+    z-index:9;
+    width:100%;
+    height:100%;
+}
+.fullsection{
+    width:100%;
+    height:100%;
+    position:relative;
+    display: flex;
+}
+.inner_div{
+    position: relative;
+    width: 50%; 
+    height: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* 텍스트박스 */
+p,h2{
+    margin: 20px;
+}
+
+.text_div{
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+}
+article{
+    padding: 20px;
+    box-shadow: 1px 1px 30px #626262;
+    backdrop-filter: blur(10px)
+}
+.text_div h2{
+    color:#fff;font-size:4em;font-weight:bold;
+
+}
+.text_div p{
+    color:#fff;font-size:3.5em;
+}
+.text_div p:not(:first-child){
+    color:#fff;font-size:1.5em;font-weight:400;line-height: 150%;
+}
+
+/* 수성 */
+.mercury {
+    width: 152px;
+    height: 152px;
+	background: linear-gradient(135deg, #d9d9d9, #a6a6a6, #595959, #8eaebd);
+    background-image:url('https://upload.wikimedia.org/wikipedia/commons/9/92/Solarsystemscope_texture_2k_mercury.jpg');
+    animation: planetsMove 100s linear infinite;
+    top: 50%;
+    left: 50%;
+    transform: translate(-150%,-50%) rotate(45deg) ;
+}
+/* 금성 */
+.venus{
+    width: 380px;
+    height: 380px;
+    background: linear-gradient(135deg, #fbe6a2, #f7d07a, #e3b661, #d49e5a);
+    background-image: url('https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/4/40/Solarsystemscope_texture_2k_venus_surface.jpg');
+    animation: planetsMove 100s linear infinite;
+    top: 50%;
+    left: 45%;
+    transform: translate(-50%,-50%) rotate(45deg) ;
+}
+/* 지구 */
+.earth{
+    width: 400px;
+    height: 400px;
+    animation: planetsMove 120s linear infinite;
+    background-image:url('https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg'), url('https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73884/world.topo.bathy.200411.3x5400x2700.jpg');
+    background-size: 120% ;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%,-50%) rotate(45deg) ;
+}
+.earth::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg');
+    animation: planetsMove 200s linear infinite;
+    opacity: 0.3;
+}
+/*  화성 */
+.mars{
+    width: 212px;
+    height: 212px;
+    animation: planetsMove 100s linear infinite;
+    background-image:url('https://www.solarsystemscope.com/textures/download/2k_mars.jpg'), url('https://upload.wikimedia.org/wikipedia/commons/4/46/Solarsystemscope_texture_2k_mars.jpg');
+    top: 50%;
+    left: 50%;
+    transform: translate(-150%,-50%) rotate(45deg) ;
+}
+/* 목성 */
+.jupiter{
+    width: 1388px;
+    height: 1388px;
+    background-image:url('https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg'), url('https://upload.wikimedia.org/wikipedia/commons/b/be/Solarsystemscope_texture_2k_jupiter.jpg');
+    animation: planetsMove 600s linear infinite;
+    top: -10%;
+    left: -50%;
+    transform: rotate(45deg) ;
+}
+ /* 토성 */
+.saturn{
+    width:1000px;
+    height: 1000px;        
+    animation: planetsMove 400s linear infinite;
+    background-image:url('https://www.solarsystemscope.com/textures/download/2k_saturn.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/e/ea/Solarsystemscope_texture_2k_saturn.jpg');
+    transform: rotate(50deg) ;
+}
+/* 천왕성 */
+.uranus{
+    width:992px;
+    height: 992px;
+    animation: planetsMove 100s linear infinite;
+    background-image:url('https://www.solarsystemscope.com/textures/download/2k_uranus.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/9/95/Solarsystemscope_texture_2k_uranus.jpg');
+    transform: rotate(55deg) ;
+}
+/* 해왕성 */
+.neptune{
+    width:844px;
+    height: 844px;
+    animation: planetsMove 100s linear infinite;
+    background-image:url('https://www.solarsystemscope.com/textures/download/2k_neptune.jpg'),url('https://upload.wikimedia.org/wikipedia/commons/1/1e/Solarsystemscope_texture_2k_neptune.jpg');
+    transform: rotate(58deg) ;
+}
+
+/* 행성 공통 */
+.left_div{
+    margin: 0% auto;
+    border-radius: 50%;
+    position: relative; 
+    overflow: hidden;
+    background-size: auto 100%; 
+    box-shadow: inset -10px -10px 100px rgba(0,0,0,0.9);
+}
+
+/* 행성 애니메이션 */
+@keyframes planetsMove {
+0% {
+    background-position: 0% 50%;
+}
+50% {
+    background-position: 100% 50%;
+}
+100% {
+    background-position: 0% 50%;
+}
+}
+
+ul, li{margin:0;padding:0;list-style:none}
+.quick {position:fixed;right:20px;top:50%;transform:translateY(-50%); z-index:100000}
+.quick li {width:10px;height:10px;margin-bottom:10px; border-radius:15px;border:2px solid #fff;cursor:pointer;}
+.quick .on {background:#fff;}
+
+.margin_0_a{
+    margin: 0 auto;
+}
